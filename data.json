@@ -1,0 +1,19 @@
+{
+  "books": [
+    {"id": 1, "title": "Design Patterns", "author": "Erich Gamma", "year": 1994, "status": "Available"},
+    {"id": 2, "title": "Clean Code", "author": "Robert C. Martin", "year": 2008, "status": "Issued"},
+    {"id": 3, "title": "Digital Fortress", "author": "Dan Brown", "year": 1998, "status": "Available"},
+    {"id": 4, "title": "The Pragmatic Programmer", "author": "Andy Hunt", "year": 1999, "status": "Available"},
+    {"id": 5, "title": "Atomic Habits", "author": "James Clear", "year": 2018, "status": "Returned"}
+  ],
+  "members": [
+    {"id": 1, "name": "Aman", "email": "aman@example.com", "joined": "2024-01-18"},
+    {"id": 2, "name": "sima", "email": "simma@example.com", "joined": "2023-11-03"},
+    {"id": 3, "name": "rima", "email": "rima@example.com", "joined": "2024-02-09"}
+  ],
+  "reports": [
+    {"label": "Overdue Books", "value": 7},
+    {"label": "Active Members", "value": 143},
+    {"label": "Books Issued", "value": 52}
+  ]
+}
